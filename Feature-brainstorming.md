@@ -16,9 +16,8 @@ User notifications
 Implement Sandstone design
 --------------------------
 * http://www.mozilla.org/en-US/styleguide/
-* https://assets.mozillalabs.com/
-* TabZilla: https://github.com/debloper/tabzilla
-* Responsive design
+* TabZilla
+* Responsive design (homepage + admin)
 
 Glossary & spellchecker
 -----------------------
