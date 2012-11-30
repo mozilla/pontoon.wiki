@@ -38,8 +38,8 @@ Send e-mails to admins
 * http://stackoverflow.com/questions/6914687/django-sending-email
 * https://docs.djangoproject.com/en/1.4/topics/email/
 
-<pontoon> tag
--------------
+Pontoon HTML tag
+----------------
 * Identifying strings is still not perfect: https://github.com/mathjazz/pontoon/commit/7fefc6e2baab8bb174736d996015972bc823cd5f
 * Investigate the use of <pontoon> tag?
 * Resources: http://horv.at/blog/implementing-hooks/
