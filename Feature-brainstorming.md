@@ -1,3 +1,5 @@
+We would like to collect all the ideas for feature enhancements of Pontoon in a single place. If you have ideas for features not listed here, please add them below. Include any references to more detailed implementation ideas.
+
 Admin permissions change
 ------------------------
 * Every user should be able to add projects and manage his own projects.
