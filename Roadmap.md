@@ -1,6 +1,6 @@
 What needs to be done before we release Pontoon 1.0? Short answer: we want to be able to localize [a simple project](http://whatcanidoformozilla.org/) with existing Mozilla infrastructure (repositories) and contributors (permissions). Long answer: this document.
 
-### Repositories
+### Repositories [Ratnadeep]
 * Store [the simple project](http://whatcanidoformozilla.org/) in VCS.
 * Update from VCS as frequently as possible by a [cronjob](https://github.com/jsocol/django-cronjobs). Resolve conflicts by silently allowing upstream to win.
 * SVN (+ Transifex): remove obsolete entities from the DB when updating.
@@ -17,7 +17,7 @@ for message, code in e.args[1]:
     log.debug(code)
 ```
 
-### Permissions
+### Permissions [Ratnadeep]
 * Permission to localize is granted only to members of Mozillians l10n group, based on [Mozillians API](https://wiki.mozilla.org/Mozillians/API-Specification/List_Users/). Also store user's full name.
 
 ### Bugfixes
