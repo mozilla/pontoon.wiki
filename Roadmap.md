@@ -5,7 +5,7 @@ What needs to be done before we release Pontoon 1.0? Short answer: we want to be
 * Update from VCS as frequently as possible by a [cronjob](https://github.com/jsocol/django-cronjobs). Resolve conflicts by silently allowing upstream to win.
 * SVN (+ Transifex): remove obsolete entities from the DB when updating.
 
-### Admin
+### Admin [mathjazz]
 * Add repository type field (HG, SVN, Transifex).
 * Add l10n-format field to allow various VCS-type and l10n-format combinations (e.g. HG repos with .po files).
 * On update:
@@ -20,6 +20,6 @@ for message, code in e.args[1]:
 ### Permissions [Ratnadeep]
 * Permission to localize is granted only to members of Mozillians l10n group, based on [Mozillians API](https://wiki.mozilla.org/Mozillians/API-Specification/List_Users/). Also store user's full name.
 
-### Bugfixes
+### Bugfixes [mathjazz]
 * [Mixed content blocking](https://blog.mozilla.org/security/2013/05/16/mixed-content-blocking-in-firefox-aurora/) prevents projects on HTTP to load.
 * Editing in advanced mode is not possible (textarea never gets focus).
