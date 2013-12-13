@@ -22,4 +22,4 @@ for message, code in e.args[1]:
 
 ### Bugfixes [mathjazz]
 * [Mixed content blocking](https://blog.mozilla.org/security/2013/05/16/mixed-content-blocking-in-firefox-aurora/) prevents projects on HTTP to load.
-_* Editing in advanced mode is not possible (textarea never gets focus)._
+* _Editing in advanced mode is not possible (textarea never gets focus)._
