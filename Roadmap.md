@@ -1,12 +1,12 @@
 What needs to be done before we release Pontoon 1.0? Short answer: we want to be able to localize [a simple project](http://whatcanidoformozilla.org/) with existing Mozilla infrastructure (repositories) and contributors (permissions). Long answer: this document.
 
 ### Repositories [Ratnadeep]
-* Store [the simple project](http://whatcanidoformozilla.org/) in VCS.
+* _Store [the simple project](http://whatcanidoformozilla.org/) in VCS._
 * Update from VCS as frequently as possible by a [cronjob](https://github.com/jsocol/django-cronjobs). Resolve conflicts by silently allowing upstream to win.
 * SVN (+ Transifex): remove obsolete entities from the DB when updating.
 
 ### Admin [mathjazz]
-* Add repository type field (HG, SVN, Transifex).
+* _Add repository type field (HG, SVN, Transifex, etc.)._
 * Add l10n-format field to allow various VCS-type and l10n-format combinations (e.g. HG repos with .po files).
 * On update:
  * If successul: save new data to project.
