@@ -7,7 +7,7 @@ What needs to be done before we release Pontoon 1.0? Short answer: we want to be
 
 ### Admin [mathjazz]
 * _Add repository type field (HG, SVN, Transifex, etc.)._
-* Add l10n-format field to allow various VCS-type and l10n-format combinations (e.g. HG repos with .po files).
+* _Add l10n-format field to allow various VCS-type and l10n-format combinations (e.g. HG repos with .po files)._
 * On update:
  * If successul: save new data to project.
  * If repo URL changes: warn and if confirmed: delete old repo and clone/checkout.
