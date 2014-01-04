@@ -18,7 +18,7 @@ for message, code in e.args[1]:
 ```
 
 ### Permissions [Ratnadeep]
-* Permission to localize is granted only to members of Mozillians l10n group, based on [Mozillians API](https://wiki.mozilla.org/Mozillians/API-Specification/List_Users/). Also store user's full name.
+* _Permission to localize is granted only to members of Mozillians l10n group, based on [Mozillians API](https://wiki.mozilla.org/Mozillians/API-Specification/List_Users/). Also store user's full name._
 
 ### Bugfixes [mathjazz]
 * [Mixed content blocking](https://blog.mozilla.org/security/2013/05/16/mixed-content-blocking-in-firefox-aurora/) prevents projects on HTTP to load.
