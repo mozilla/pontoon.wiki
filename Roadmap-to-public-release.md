@@ -17,7 +17,7 @@ for message, code in e.args[1]:
     log.debug(code)
 ```
 
-### Permissions [Ratnadeep]
+### Permissions [mathjazz]
 * _Permission to localize is granted only to members of Mozillians l10n group, based on [Mozillians API](https://wiki.mozilla.org/Mozillians/API-Specification/List_Users/). Also store user's full name._
 
 ### Bugfixes [mathjazz]
