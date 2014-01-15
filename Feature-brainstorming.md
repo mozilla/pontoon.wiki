@@ -33,12 +33,6 @@ The prospect here is to streamline the triage of incoming contributions. This ma
 * We should make it easy to show all suggestions made by one guy or remove everything that the other guy did, because it’s spam.
 * Checking for target = source.
 
-Send e-mails to admins
-----------------------
-* http://david.feinzeig.com/blog/2012/02/18/tips-for-creating-404-page-not-found-and-500-server-error-templates-in-django-plus-configuring-email-alerts/
-* http://stackoverflow.com/questions/6914687/django-sending-email
-* https://docs.djangoproject.com/en/1.4/topics/email/
-
 Pontoon HTML tag
 ----------------
 * Identifying strings is still not perfect: https://github.com/mathjazz/pontoon/commit/7fefc6e2baab8bb174736d996015972bc823cd5f
