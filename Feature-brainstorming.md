@@ -13,12 +13,6 @@ User notifications
 * Show notifications in the UI.
 * Send notifications via email (Persona).
 
-Implement Sandstone design
---------------------------
-* http://www.mozilla.org/en-US/styleguide/
-* TabZilla
-* Responsive design (homepage + admin)
-
 Glossary & spellchecker
 -----------------------
 * http://transvision.mozfr.org/
