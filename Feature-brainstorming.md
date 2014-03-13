@@ -13,9 +13,8 @@ User notifications
 * Show notifications in the UI.
 * Send notifications via email (Persona).
 
-Glossary & spellchecker
+Spellchecker
 -----------------------
-* http://transvision.mozfr.org/
 * Checking for multiple blanks in the translation.
 * Checking for extra blanks at the end and at the beginning.
 * Checking for missing or wrong (ending) interpunction – we keep forgetting terminal periods for instance. (Goofynote here: toggling this checking feature on/off must be controlled by the user (namely: the translator) because there are various lang usecases where the automatic checking will give annoying false positive).
