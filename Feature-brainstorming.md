@@ -1,31 +1,5 @@
 We would like to collect all the ideas for feature enhancements of Pontoon in a single place. If you have ideas for features not listed here, please add them below. Include any references to more detailed implementation ideas.
 
-Admin permissions change
-------------------------
-* Every user should be able to add projects and manage his own projects.
-* Privileged users should be able to manage all projects.
-* Use home.html instead of admin.html, with Add project at the bottom and edit button for projects user can manage.
-* Also display user created projects without entities, but show admin on click.
-
-User notifications
-------------------
-* Notify users about new strings, updated strings, etc. 
-* Show notifications in the UI.
-* Send notifications via email (Persona).
-
-Spellchecker
------------------------
-* Checking for multiple blanks in the translation.
-* Checking for extra blanks at the end and at the beginning.
-* Checking for missing or wrong (ending) interpunction – we keep forgetting terminal periods for instance. (Goofynote here: toggling this checking feature on/off must be controlled by the user (namely: the translator) because there are various lang usecases where the automatic checking will give annoying false positive).
-
-Filters and batch operations
-----------------------------
-The prospect here is to streamline the triage of incoming contributions. This may need to scale up pretty badly, say 1000s of contributions with a signal to noise ratio in the % scale.
-* Maintaining control over who localized what and when will be useful together with batch operations.
-* We should make it easy to show all suggestions made by one guy or remove everything that the other guy did, because it’s spam.
-* Checking for target = source.
-
 Pontoon HTML tag
 ----------------
 * Identifying strings is still not perfect: https://github.com/mathjazz/pontoon/commit/7fefc6e2baab8bb174736d996015972bc823cd5f
