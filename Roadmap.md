@@ -1,7 +1,7 @@
 ## Add support for XLIFF
 - Needed to localize Firefox for iOS
 
-## Investigate use of PostgreSQL Levenshtein function
+## Use of PostgreSQL Levenshtein function
 - Might speed up translation memory requests
 - Resources: http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html
 
