@@ -25,12 +25,16 @@
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
 
 ## Project-wide operations
-- stats, search, pre-fill from translation memory as fuzzy, filter unreviewed suggestions and recent translations
+- As opposed to resource-wide available in sidebar
+- Stats, search, filter unreviewed suggestions and recent translations
+- Maybe: pre-fill from translation memory as fuzzy
 
 ## Basic L20n support
 - Required format features: https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA
 - UI ideas: http://labs.braniecki.net/l10n-tool/
 
 ## In-place Firefox OS localization
-- provide a way to match gaia apps from axel with appropriate resources
-- management command for creating subpages?
+- https://github.com/Pike/l12y-data
+- https://github.com/Pike/l12y-render
+- Find a way to match gaia apps with l10n resources
+- Management command for creating subpages?
