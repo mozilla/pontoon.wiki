@@ -21,14 +21,16 @@
 ##### User privileges
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
 
-##### Project-wide operations
-- As opposed to resource-wide available in sidebar
+##### Add project-wide operations
+- As opposed to resource-wide operations available in sidebar.
 - Stats, search, filter unreviewed suggestions and recent translations
 - Maybe: pre-fill from translation memory as fuzzy
 
 ##### Basic L20n support
-- Required format features: https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA
-- UI ideas: http://labs.braniecki.net/l10n-tool/
+- L20n is the new l10n platform by Mozilla with new file format.
+- It will be used soon for Firefox OS localization, but with limited format support.
+- We need to add support for the [required format features, parser and serializer are available](https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA).
+- [UI ideas](http://labs.braniecki.net/l10n-tool/).
 
 ##### In-place Firefox OS localization
 - https://github.com/Pike/l12y-data
