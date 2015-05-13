@@ -1,19 +1,16 @@
 ##### Add support for XLIFF
-- Needed to localize Firefox for iOS
+- Needed to localize Firefox for iOS.
 
-##### Use of PostgreSQL Levenshtein function
-- Might speed up translation memory requests
-- Resources: http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html
+##### Optimize translation memory calculations
+- [Translation memory requests](https://github.com/mozilla/pontoon/blob/d51c54c436326e46bbf9b6c93f5a7d64e3247ac8/pontoon/base/views.py#L774) should be optimized.
+- [PostgreSQL Levenshtein implementation](http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html) might help with that.
 
 ##### Project and locale specific leaderboard
-- Same as https://pontoon.mozilla.org/contributors/, but project- and locale-specific
-- Should be available on project and locale landing pages
+- Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
+- Should be available on [project](https://pontoon.mozilla.org/projects/pontoon-intro/) and [locale](https://pontoon.mozilla.org/sl/) landing pages.
 
 ##### Optimize commit_projects.py
-- Only commit project-locale pairs with translations changed since last commit
-
-##### Make first user in the database admin
-- To simplify Pontoon setup
+- Only commit project-locale pairs with translations changed since last commit.
 
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
@@ -38,3 +35,7 @@
 - https://github.com/Pike/l12y-render
 - Find a way to match gaia apps with l10n resources
 - Management command for creating subpages?
+
+##### Make first user created in the database admin
+- To simplify Pontoon setup for developers.
+- Or figure out replacement solution the [current one](https://bugzilla.mozilla.org/show_bug.cgi?id=1011413#c0).
