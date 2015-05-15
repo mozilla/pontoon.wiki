@@ -33,8 +33,8 @@
 
 ##### In-place Firefox OS localization
 - To load Firefox OS apps, we create DOM fragments ([l12y-data](https://github.com/Pike/l12y-data) [l12y-render](https://github.com/Pike/l12y-render)).
-- We need to find a way to match l10n resourcesin Firefox OS apps with l10n resources in l10n repository.
-- Also useful would be management command for creating subpages for each app DOM fragment.
+- Match l10n resourcesin Firefox OS apps with l10n resources in l10n repository.
+- Add management command for creating subpages for each app DOM fragment.
 
 ##### Make first user created in the database admin
 - To simplify Pontoon setup for developers.
