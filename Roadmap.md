@@ -23,8 +23,7 @@
 
 ##### Add project-wide operations
 - As opposed to resource-wide operations available in sidebar.
-- Stats, search, filter unreviewed suggestions and recent translations
-- Maybe: pre-fill from translation memory as fuzzy
+- Find the right spot in the translate UI for project-wide stats, search, replace, filter.
 
 ##### Basic L20n support
 - L20n is the new l10n platform by Mozilla with new file format.
