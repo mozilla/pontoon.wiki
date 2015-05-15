@@ -26,10 +26,10 @@
 - Find the right spot in the translate UI for project-wide stats, search, replace, filter.
 
 ##### Basic L20n support
-- L20n is the new l10n platform by Mozilla with new file format.
+- [L20n](http://l20n.org) is the new l10n platform by Mozilla with new file format.
 - It will be used soon for Firefox OS localization, but with limited format support.
-- We need to add support for the [required format features, parser and serializer are available](https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA).
-- [UI ideas](http://labs.braniecki.net/l10n-tool/).
+- Resources: [requirements, parser and serializer](https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA).
+- [UI ideas](http://labs.braniecki.net/l10n-tool/) for advanced (not yet required) L20n features.
 
 ##### In-place Firefox OS localization
 - https://github.com/Pike/l12y-data
