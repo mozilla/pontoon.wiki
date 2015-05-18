@@ -1,3 +1,5 @@
+## TODO
+
 ##### Optimize translation memory calculations
 - [Translation memory requests](https://github.com/mozilla/pontoon/blob/d51c54c436326e46bbf9b6c93f5a7d64e3247ac8/pontoon/base/views.py#L774) should be optimized.
 - [PostgreSQL Levenshtein implementation](http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html) might help with that.
@@ -37,5 +39,7 @@
 - To simplify Pontoon setup for developers.
 - Or figure out replacement solution the [current one](https://bugzilla.mozilla.org/show_bug.cgi?id=1011413#c0).
 
-##### (DONE) Add support for XLIFF
+## DONE
+
+##### Add support for XLIFF
 - Needed to localize Firefox for iOS.
