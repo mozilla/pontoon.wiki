@@ -1,5 +1,12 @@
 ## TODO
 
+##### Filters and batch operations
+- https://bugzilla.mozilla.org/show_bug.cgi?id=983096
+
+##### Add project-wide operations
+- As opposed to resource-wide operations available in sidebar.
+- Find the right spot in the translate UI for project-wide stats, search, replace, filter.
+
 ##### Optimize translation memory calculations
 - [Translation memory requests](https://github.com/mozilla/pontoon/blob/d51c54c436326e46bbf9b6c93f5a7d64e3247ac8/pontoon/base/views.py#L774) should be optimized.
 - [PostgreSQL Levenshtein implementation](http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html) might help with that.
@@ -14,15 +21,8 @@
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
 
-##### Filters and batch operations
-- https://bugzilla.mozilla.org/show_bug.cgi?id=983096
-
 ##### User privileges
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
-
-##### Add project-wide operations
-- As opposed to resource-wide operations available in sidebar.
-- Find the right spot in the translate UI for project-wide stats, search, replace, filter.
 
 ##### Basic L20n support
 - [L20n](http://l20n.org) is the new l10n platform by Mozilla with new file format.
