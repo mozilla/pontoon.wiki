@@ -3,17 +3,24 @@
 ##### Add project-wide operations
 - As opposed to resource-wide operations available in sidebar.
 - Find the right spot in the translate UI for project-wide stats, [search](https://github.com/mozilla/pontoon/issues/38), replace, filter.
+- THIS IS WHAT WE THANK
+  - Create new project dashboard with simple pre-existing stats and a search bar.
+  - Model after verbatim project landing page.
 
 ##### User privileges
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
 - Locale-based permissions.
+  - Make can_translate permission limited to an individual locale.
 - We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
+
 
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
 - Show notifications in the profile menu and profile/contributor page.
-- Automatically send notifications when new strings are available to project translators.
+- Automatically send notifications when new strings are available to project translators. [DEFERRED]
 - Allow admins to send notifications manually.
+- Subscribe users to projects when they submit a translation
+- Have opt out checkbox on profile page for email messages.
 
 ## LOWER PRIORITY
 
@@ -45,6 +52,10 @@
 ##### Make first user created in the database admin
 - To simplify Pontoon setup for developers.
 - Or figure out replacement solution the [current one](https://bugzilla.mozilla.org/show_bug.cgi?id=1011413#c0).
+
+##### Make front page un-editable
+- Lock front page for editing, but allow the frontend to let users demo editing.
+- May require new error messages for when a page is locked down.
 
 ## DONE
 
