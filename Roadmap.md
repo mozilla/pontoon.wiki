@@ -4,16 +4,16 @@
 - As opposed to resource-wide operations available in sidebar.
 - Find the right spot in the translate UI for project-wide stats, [search](https://github.com/mozilla/pontoon/issues/38), replace, filter.
 
+##### User privileges
+- https://bugzilla.mozilla.org/show_bug.cgi?id=952488
+- Locale-based permissions.
+- We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
+
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
 - Show notifications in the profile menu and profile/contributor page.
 - Automatically send notifications when new strings are available to project translators.
 - Allow admins to send notifications manually.
-
-##### User privileges
-- https://bugzilla.mozilla.org/show_bug.cgi?id=952488
-- Locale-based permissions.
-- We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
 
 ## LOWER PRIORITY
 
