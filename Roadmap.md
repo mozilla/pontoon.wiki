@@ -1,17 +1,27 @@
-## TODO
+## HIGH PRIORITY
 
 ##### Add project-wide operations
 - As opposed to resource-wide operations available in sidebar.
 - Find the right spot in the translate UI for project-wide stats, [search](https://github.com/mozilla/pontoon/issues/38), replace, filter.
 
-##### Filters and batch operations
-- https://bugzilla.mozilla.org/show_bug.cgi?id=983096
-
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
+- Show notifications in the profile menu and profile/contributor page.
+- Automatically send notifications when new strings are available to project translators.
+- Allow admins to send notifications manually.
 
 ##### User privileges
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
+- Locale-based permissions.
+- We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
+
+## LOWER PRIORITY
+
+##### Filters and batch operations
+- https://bugzilla.mozilla.org/show_bug.cgi?id=983096
+
+##### Optimize commit_projects.py
+- Only commit project-locale pairs with translations changed since last commit.
 
 ##### Optimize translation memory calculations
 - [Translation memory requests](https://github.com/mozilla/pontoon/blob/d51c54c436326e46bbf9b6c93f5a7d64e3247ac8/pontoon/base/views.py#L774) should be optimized.
@@ -20,9 +30,6 @@
 ##### Project and locale specific leaderboard
 - Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
 - Should be available on [project](https://pontoon.mozilla.org/projects/pontoon-intro/) and [locale](https://pontoon.mozilla.org/sl/) landing pages.
-
-##### Optimize commit_projects.py
-- Only commit project-locale pairs with translations changed since last commit.
 
 ##### Basic L20n support
 - [L20n](http://l20n.org) is the new l10n platform by Mozilla with new file format.
