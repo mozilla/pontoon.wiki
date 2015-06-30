@@ -13,7 +13,6 @@
   - Make can_translate permission limited to an individual locale.
 - We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
 
-
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
 - Show notifications in the profile menu and profile/contributor page.
@@ -21,6 +20,9 @@
 - Allow admins to send notifications manually.
 - Subscribe users to projects when they submit a translation
 - Have opt out checkbox on profile page for email messages.
+
+##### Conflict resolution for all VCSes
+- https://bugzilla.mozilla.org/show_bug.cgi?id=1178874
 
 ## LOWER PRIORITY
 
