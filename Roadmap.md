@@ -40,12 +40,6 @@
 - Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
 - Should be available on [project](https://pontoon.mozilla.org/projects/pontoon-intro/) and [locale](https://pontoon.mozilla.org/sl/) landing pages.
 
-##### Basic L20n support
-- [L20n](http://l20n.org) is the new l10n platform by Mozilla with new file format.
-- It will be used soon for Firefox OS localization, but with limited format support.
-- Resources: [requirements, parser and serializer](https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA).
-- [UI ideas](http://labs.braniecki.net/l10n-tool/) for advanced (not yet required) L20n features.
-
 ##### In-place Firefox OS localization
 - To load Firefox OS apps, we create DOM fragments ([l12y-data](https://github.com/Pike/l12y-data) [l12y-render](https://github.com/Pike/l12y-render)).
 - Match l10n resourcesin Firefox OS apps with l10n resources in l10n repository.
@@ -63,3 +57,9 @@
 
 ##### Add support for XLIFF
 - Needed to localize Firefox for iOS.
+
+##### Basic L20n support
+- [L20n](http://l20n.org) is the new l10n platform by Mozilla with new file format.
+- It will be used soon for Firefox OS localization, but with limited format support.
+- Resources: [requirements](https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA), [parser and serializer](https://github.com/l20n/python-l20n/).
+- [UI ideas](http://labs.braniecki.net/l10n-tool/) for advanced (not yet required) L20n features.
