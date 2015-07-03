@@ -32,13 +32,17 @@
 ##### Optimize commit_projects.py
 - Only commit project-locale pairs with translations changed since last commit.
 
-##### Optimize translation memory calculations
-- [Translation memory requests](https://github.com/mozilla/pontoon/blob/d51c54c436326e46bbf9b6c93f5a7d64e3247ac8/pontoon/base/views.py#L774) should be optimized.
-- [PostgreSQL Levenshtein implementation](http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html) might help with that.
-
 ##### Project and locale specific leaderboard
 - Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
 - Should be available on [project](https://pontoon.mozilla.org/projects/pontoon-intro/) and [locale](https://pontoon.mozilla.org/sl/) landing pages.
+
+##### Make front page un-editable
+- Lock front page for editing, but allow the frontend to let users demo editing.
+- May require new error messages for when a page is locked down.
+
+##### Optimize translation memory calculations
+- [Translation memory requests](https://github.com/mozilla/pontoon/blob/d51c54c436326e46bbf9b6c93f5a7d64e3247ac8/pontoon/base/views.py#L774) should be optimized.
+- [PostgreSQL Levenshtein implementation](http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html) might help with that.
 
 ##### In-place Firefox OS localization
 - To load Firefox OS apps, we create DOM fragments ([l12y-data](https://github.com/Pike/l12y-data) [l12y-render](https://github.com/Pike/l12y-render)).
@@ -48,10 +52,6 @@
 ##### Make first user created in the database admin
 - To simplify Pontoon setup for developers.
 - Or figure out replacement solution the [current one](https://bugzilla.mozilla.org/show_bug.cgi?id=1011413#c0).
-
-##### Make front page un-editable
-- Lock front page for editing, but allow the frontend to let users demo editing.
-- May require new error messages for when a page is locked down.
 
 ## DONE
 
