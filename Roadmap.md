@@ -1,11 +1,10 @@
 ## HIGH PRIORITY
 
 ##### Add project-wide operations
-- As opposed to resource-wide operations available in sidebar.
-- Find the right spot in the translate UI for project-wide stats, [search](https://github.com/mozilla/pontoon/issues/38), replace, filter.
-- THIS IS WHAT WE THANK
-  - Create new project dashboard with simple pre-existing stats and a search bar.
-  - Model after verbatim project landing page.
+- https://bugzilla.mozilla.org/show_bug.cgi?id=1178880
+- As opposed to resource-wide operations available in sidebar, like [search](https://github.com/mozilla/pontoon/issues/38).
+- Create new project dashboard with simple pre-existing stats and a search bar.
+- Model after verbatim project landing page.
 
 ##### User privileges
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
