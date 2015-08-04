@@ -52,6 +52,10 @@
 - To simplify Pontoon setup for developers.
 - Or figure out replacement solution the [current one](https://bugzilla.mozilla.org/show_bug.cgi?id=1011413#c0).
 
+##### Implement Persona replacement
+- Consider Mozilla LDAP and Firefox Accounts (via OAuth).
+- Keep email as unique user identifier: allows us to get in touch with people, which is important.
+
 ## DONE
 
 ##### Add support for XLIFF
