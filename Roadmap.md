@@ -28,8 +28,8 @@
 ##### Filters and batch operations
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983096
 
-##### Optimize commit_projects.py
-- Only commit project-locale pairs with translations changed since last commit.
+##### Optimize sync_projects.py
+- Only commit project-locale pairs with translations or VCS changed since last cycle.
 
 ##### Project and locale specific leaderboard
 - Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
