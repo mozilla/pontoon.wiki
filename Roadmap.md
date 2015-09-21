@@ -32,6 +32,7 @@
 - Only commit project-locale pairs with translations or VCS changed since last cycle.
 
 ##### Project and locale specific leaderboard
+https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
 - Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
 - Should be available on [project](https://pontoon.mozilla.org/projects/pontoon-intro/) and [locale](https://pontoon.mozilla.org/sl/) landing pages.
 
