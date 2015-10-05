@@ -25,9 +25,6 @@
 ##### Filters and batch operations
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983096
 
-##### Optimize sync_projects.py
-- Only commit project-locale pairs with translations or VCS changed since last cycle.
-
 ##### Project and locale specific leaderboard
 https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
 - Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
@@ -67,3 +64,6 @@ https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
 
 ##### Conflict resolution for all VCSes
 - https://bugzilla.mozilla.org/show_bug.cgi?id=1178874
+
+##### Optimize sync_projects.py
+- Only commit project-locale pairs with translations or VCS changed since last cycle.
