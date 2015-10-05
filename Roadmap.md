@@ -20,9 +20,6 @@
 - Subscribe users to projects when they submit a translation
 - Have opt out checkbox on profile page for email messages.
 
-##### Conflict resolution for all VCSes
-- https://bugzilla.mozilla.org/show_bug.cgi?id=1178874
-
 ## LOWER PRIORITY
 
 ##### Filters and batch operations
@@ -67,3 +64,6 @@ https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
 - It will be used soon for Firefox OS localization, but with limited format support.
 - Resources: [requirements](https://groups.google.com/forum/#!topic/mozilla.tools.l10n/C1dlEaG-OKA), [parser and serializer](https://github.com/l20n/python-l20n/).
 - [UI ideas](http://labs.braniecki.net/l10n-tool/) for advanced (not yet required) L20n features.
+
+##### Conflict resolution for all VCSes
+- https://bugzilla.mozilla.org/show_bug.cgi?id=1178874
