@@ -2,9 +2,11 @@
 
 ##### User privileges
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
-- Locale-based permissions.
-  - Make can_translate permission limited to an individual locale.
+- Make can_translate permission limited to an individual locale.
 - We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
+
+##### Add Filters to project-wide search
+- https://bugzilla.mozilla.org/show_bug.cgi?id=1215109
 
 ##### Batch operations
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983096
@@ -13,16 +15,12 @@
 - Delete all translations
 - Replace keyword with another word
 
-##### Add Filters to project-wide search
-- https://bugzilla.mozilla.org/show_bug.cgi?id=1215109
-
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
 - Show notifications in the profile menu and profile/contributor page.
-- Automatically send notifications when new strings are available to project translators. [DEFERRED]
 - Allow admins to send notifications manually.
-- Subscribe users to projects when they submit a translation
-- Have opt out checkbox on profile page for email messages.
+- Subscribe users to projects when they submit a translation.
+- Have opt-out checkbox on profile page for email messages.
 
 ## LOWER PRIORITY
 
