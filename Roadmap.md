@@ -1,11 +1,5 @@
 ## HIGH PRIORITY
 
-##### Add project-wide operations
-- https://bugzilla.mozilla.org/show_bug.cgi?id=1178880
-- As opposed to resource-wide operations available in sidebar, like [search](https://github.com/mozilla/pontoon/issues/38).
-- Create new project dashboard with simple pre-existing stats and a search bar.
-- Model after verbatim project landing page.
-
 ##### User privileges
 - https://bugzilla.mozilla.org/show_bug.cgi?id=952488
 - Locale-based permissions.
@@ -67,3 +61,9 @@ https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
 
 ##### Optimize sync_projects.py
 - Only commit project-locale pairs with translations or VCS changed since last cycle.
+
+##### Add project-wide operations
+- https://bugzilla.mozilla.org/show_bug.cgi?id=1178880
+- As opposed to resource-wide operations available in sidebar, like [search](https://github.com/mozilla/pontoon/issues/38).
+- Create new project dashboard with simple pre-existing stats and a search bar.
+- Model after verbatim project landing page.
