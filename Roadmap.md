@@ -6,6 +6,9 @@
   - Make can_translate permission limited to an individual locale.
 - We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
 
+##### Filters and batch operations
+- https://bugzilla.mozilla.org/show_bug.cgi?id=983096
+
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
 - Show notifications in the profile menu and profile/contributor page.
@@ -15,14 +18,6 @@
 - Have opt out checkbox on profile page for email messages.
 
 ## LOWER PRIORITY
-
-##### Filters and batch operations
-- https://bugzilla.mozilla.org/show_bug.cgi?id=983096
-
-##### Project and locale specific leaderboard
-https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
-- Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
-- Should be available on [project](https://pontoon.mozilla.org/projects/pontoon-intro/) and [locale](https://pontoon.mozilla.org/sl/) landing pages.
 
 ##### Make front page un-editable
 - Lock front page for editing, but allow the frontend to let users demo editing.
@@ -67,3 +62,8 @@ https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
 - As opposed to resource-wide operations available in sidebar, like [search](https://github.com/mozilla/pontoon/issues/38).
 - Create new project dashboard with simple pre-existing stats and a search bar.
 - Model after verbatim project landing page.
+
+##### Project and locale specific leaderboard
+https://bugzilla.mozilla.org/show_bug.cgi?id=1206779
+- Same as general [leaderboard](https://pontoon.mozilla.org/contributors/), but project- and locale-specific.
+- Should be available on [project](https://pontoon.mozilla.org/projects/pontoon-intro/) and [locale](https://pontoon.mozilla.org/sl/) landing pages.
