@@ -6,8 +6,11 @@
   - Make can_translate permission limited to an individual locale.
 - We need to create a new level of users (locale module owners), that can also give other users permission to accept/localize/commit for a specific locale.
 
-##### Filters and batch operations
+##### Batch operations
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983096
+
+##### Add Filters to project-wide search
+- https://bugzilla.mozilla.org/show_bug.cgi?id=1215109
 
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
