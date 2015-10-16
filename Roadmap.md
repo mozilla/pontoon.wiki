@@ -10,10 +10,6 @@
 
 ##### Batch operations
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983096
-- Added to sidebar
-- Approve all translations
-- Delete all translations
-- Replace keyword with another word
 
 ##### User notifications
 - https://bugzilla.mozilla.org/show_bug.cgi?id=983092
