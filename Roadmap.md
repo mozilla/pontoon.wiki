@@ -37,10 +37,6 @@
 - Match l10n resourcesin Firefox OS apps with l10n resources in l10n repository.
 - Add management command for creating subpages for each app DOM fragment.
 
-##### Make first user created in the database admin
-- To simplify Pontoon setup for developers.
-- Or figure out replacement solution the [current one](https://bugzilla.mozilla.org/show_bug.cgi?id=1011413#c0).
-
 ## DONE
 
 ##### Add support for XLIFF
