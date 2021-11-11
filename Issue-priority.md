@@ -1,4 +1,4 @@
-[Bug](https://bugzilla.mozilla.org/buglist.cgi?component=Pontoon&product=Webtools&bug_status=__open__&list_id=12639629) priority can be set by reporter, assignee or on bug triage, usually performed in the beginning of every quarter.
+Issue priority is set by project admins.
 
 * **P1**: Must be fixed immediately, drop any other work.
 * **P2**: We want to ship this soon.
